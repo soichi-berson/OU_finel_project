@@ -4,6 +4,23 @@
 This project is the **final project for the Open University**, focusing on **daily audience data analysis** using both **KMeans clustering** and **LSTM anomaly detection**.  
 It processes data from MongoDB, applies machine learning models, and generates daily audience behaviour reports.
 
+## 📘 Final Project Report (OU Submission)
+
+The full academic report for this Open University final project is included in this repository:
+
+📄 **Automating_a_daily_data_analysis_report.pdf**
+
+Location: daily_report-app-OU_final_project-/Automating_a_daily_data_analysis_report.pdf
+
+The report documents:
+- Project objectives and background
+- Data pipeline and MongoDB architecture
+- KMeans clustering methodology and evaluation
+- LSTM anomaly detection design and tuning
+- Ethical considerations and limitations
+- Evaluation of automation and AI techniques
+
+
 ## 🚀 Features
 - **Data Loading** from MongoDB/GridFS
 - **KMeans Clustering** of audience viewing patterns
